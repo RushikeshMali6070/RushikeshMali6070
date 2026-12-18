@@ -1,4 +1,4 @@
-# Hi there, I'm Rushikesh Mahadev Mal 👋
+# Hi there, I'm Rushikesh Mahadev Mali 👋
 
 Welcome to my GitHub profile! I'm a Computer Science Engineering undergraduate and aspiring Software Developer passionate about building scalable, secure, and user-friendly applications. I enjoy exploring new technologies, solving problems, and turning innovative ideas into real-world solutions.
 
